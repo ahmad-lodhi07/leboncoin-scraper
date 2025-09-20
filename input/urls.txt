@@ -1,0 +1,7 @@
+# Tennis racket search URL for client - Enhanced scraper will automatically:
+# 1. Parse search results pages
+# 2. Extract individual listing URLs  
+# 3. Scrape up to 100 pages of results
+# 4. Extract: Title, Price, Description, Image URLs, Location
+
+https://www.leboncoin.fr/recherche?text=raquette+tennis
